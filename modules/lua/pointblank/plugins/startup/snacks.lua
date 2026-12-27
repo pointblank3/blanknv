@@ -50,6 +50,8 @@ return {
 
 
   after = function()
+    vim.api.nvim_set_hl(0, "DashboardGray", { fg = "#6e7386" })
+
     require("snacks").setup({
       bigfile = { enabled = true },
       indent = { enabled = true },
@@ -109,6 +111,14 @@ return {
         },
         sections = {
           { section = "header", },
+          {
+            text = {
+              { "\"Software is like sex; it's better when it's free.\" - Linus Torvalds", hl = "DashboardGray" },
+            },
+            align = "center",
+            gap = 2,
+            padding = 2,
+          },
           { section = "keys",   gap = 1, padding = 1, },
         },
       },
