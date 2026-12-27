@@ -36,8 +36,8 @@ map("n", "N", "Nzzzv", "Centered prev in search")
 
 map("n", "<C-q>", "<cmd>e#<cr>", "Most recent buffer")
 
-map("v", "J", ":m, '>+1<CR>gv=gv", "Move line down")
-map("v", "K", ":m, '<-2<CR>gv=gv", "Move line up")
+map("v", "J", ":m '>+1<CR>gv=gv", "Move line down")
+map("v", "K", ":m '<-2<CR>gv=gv", "Move line up")
 
 map({ "v", "n" }, "y", "\"+y", "Yank to clipboard")
 map({ "n", "v" }, "D", "\"_d", "Delete w/o yank")
