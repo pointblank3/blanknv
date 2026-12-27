@@ -6,5 +6,5 @@
 ## Try it out
 
 ```sh
-$ nix run github:pointblank3/blanknv 
+nix run github:pointblank3/blanknv 
 ```
