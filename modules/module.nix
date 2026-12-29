@@ -76,6 +76,7 @@
               vim-wordmotion # no setup required
               render-markdown-nvim # done
               nvim-lspconfig # done
+              nvim-ufo # done
               ;
 
             inherit (self'.packages) compile-mode;
