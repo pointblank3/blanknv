@@ -1,6 +1,9 @@
 return {
   "blink.cmp",
   event = { "BufRead", "BufNewFile" },
+  before = function()
+    require("lz.n").trigger_load("friendly-snippets")
+  end,
 
   after = function()
     require("blink.cmp").setup({
@@ -30,6 +33,19 @@ return {
         menu = {
           border = "rounded",
           scrollbar = false,
+
+          draw = {
+            components = {
+              kind_icon = {
+                text = function(ctx)
+                  local icons = require("pointblank.core.icons")
+                  local icon = (icons[ctx.kind] or "󰈚")
+
+                  return icon
+                end
+              },
+            },
+          },
         },
         ghost_text = { enabled = true },
         documentation = {
@@ -47,6 +63,14 @@ return {
         completion = {
           menu = { auto_show = true }
         }
+      },
+
+      sources = {
+        providers = {
+          snippets = {
+            opts = { friendly_snippets = true, }
+          },
+        },
       },
     })
   end

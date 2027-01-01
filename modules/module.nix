@@ -76,6 +76,7 @@
               vim-wordmotion # no setup required
               render-markdown-nvim # done
               nvim-lspconfig # done
+              friendly-snippets # done
               nvim-ufo # done
               ;
 
